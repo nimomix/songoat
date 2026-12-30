@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Songoat: the music timeline game</title>
+<meta name="description" content="Hear a mystery song and place it where it belongs on your timeline. A music game for iPhone, coming soon to the App Store.">
+<link rel="canonical" href="https://nimomix.github.io/songoat/">
+<link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<meta name="theme-color" content="#0b0c10">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Songoat: the music timeline game">
+<meta property="og:description" content="Hear a mystery song and place it where it belongs on your timeline. A music game for iPhone, coming soon to the App Store.">
+<meta property="og:url" content="https://nimomix.github.io/songoat/">
+<meta property="og:image" content="https://nimomix.github.io/songoat/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Songoat, the music timeline game">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+  <a class="brand" href="./"><img src="images/icon.webp" alt="" width="40" height="40">Songoat</a>
+  <nav aria-label="Main">
+    <a class="how" href="#how">How it plays</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="support.html">Support</a>
+  </nav>
+</header>
+<main id="main">
+<section class="wrap hero">
+  <div>
+    <h1>You know the song. <span>But what year is it from?</span></h1>
+    <p>Songoat plays you a song with no title, no artist and no year. Listen, then place it where it belongs on your timeline.</p>
+    <div class="cta">
+      <a class="button" href="#try">Try five songs</a>
+      <span class="soon">Coming soon to the App Store, for iPhone</span>
+    </div>
+  </div>
+  <div class="phone"><img src="images/home.webp" width="720" height="1564" alt="The Songoat home screen, with best scores, today’s daily challenge and the Play button"></div>
+</section>
+
+<section class="try" id="try">
+  <div class="wrap">
+    <div class="try-head">
+      <div>
+        <h2>Where does it go?</h2>
+        <p>Here you get the name. In the app you only get the music.</p>
+      </div>
+      <div class="score" id="score"></div>
+    </div>
+    <div class="ask" aria-live="polite">
+      <strong id="ask-title">Bohemian Rhapsody</strong>
+      <span class="by" id="ask-by">Queen</span>
+      <div class="say" id="ask-say">Before 1982, or after?</div>
+    </div>
+  </div>
+  <div class="track">
+    <ol id="timeline" aria-label="Your timeline"><li><div class="song"><b>1982</b><i>Billie Jean</i><small>Michael Jackson</small></div></li></ol>
+  </div>
+  <div class="after"><button class="button" id="next" type="button" hidden>Next song</button></div>
+</section>
+
+<section class="wrap" id="how" aria-label="How it plays">
+  <div class="row">
+    <div>
+      <h2>Ten songs, three lives</h2>
+      <p>Each song you place correctly stays on the timeline, so the gaps get tighter as you go. Place ten to win the round.</p>
+      <p>Not sure about one? Skip it. You get two skips a round.</p>
+    </div>
+    <div class="phone"><img src="images/place.webp" width="720" height="1564" alt="A round in progress: a mystery song is playing, and the gap after 1995 is selected on the timeline" loading=lazy></div>
+  </div>
+  <div class="row flip">
+    <div>
+      <h2>Name it and win a coin</h2>
+      <p>Say the song and the artist out loud, or type them, before the year is revealed. Get both right and you earn a coin.</p>
+      <p>Spend it later to cover a second gap when you can’t decide between two.</p>
+    </div>
+    <div class="phone"><img src="images/reveal.webp" width="720" height="1564" alt="The reveal: Hey Ya! by OutKast, 2003, placed correctly and named for a coin" loading=lazy></div>
+  </div>
+  <div class="row">
+    <div>
+      <h2>A new challenge every day</h2>
+      <p>One challenge a day, one try. Some days it’s all one decade, some days there are no easy songs, and some days you get a single life.</p>
+      <p>The whole week is on one map, so you can see what’s coming.</p>
+    </div>
+    <div class="phone"><img src="images/week.webp" width="720" height="1564" alt="This week’s daily challenges on a path, with two of seven completed" loading=lazy></div>
+  </div>
+  <div class="row flip">
+    <div>
+      <h2>Keep score with yourself</h2>
+      <p>See your best scores, your win rate, your longest streak and how many days in a row you’ve played the daily challenge.</p>
+    </div>
+    <div class="phone"><img src="images/stats.webp" width="720" height="1564" alt="The stats screen, with a 60 percent win rate and best scores" loading=lazy></div>
+  </div>
+</section>
+
+<section class="plans">
+  <div class="wrap">
+    <h2>Free to play, with more in Premium</h2>
+    <div class="pair">
+      <div>
+        <h3>Free</h3>
+        <dl>
+          <div><dt>Classic</dt><dd>Place ten songs with three lives. Play as many rounds as you like.</dd></div>
+          <div><dt>Daily challenge</dt><dd>One new challenge every day.</dd></div>
+        </dl>
+      </div>
+      <div class="premium">
+        <h3>Songoat Premium</h3>
+        <dl>
+          <div><dt>Endless</dt><dd>Keep going until your lives run out.</dd></div>
+          <div><dt>Pass &amp; play</dt><dd>One phone, taking turns. First to the target wins.</dd></div>
+        </dl>
+      </div>
+    </div>
+    <p class="fine">Premium is an auto-renewing weekly or monthly subscription. The app shows the price before you buy, and you can cancel any time in your App Store account settings.</p>
+  </div>
+</section>
+
+<section class="wrap music">
+  <h2>Thousands of songs, from the 50s to today</h2>
+  <p>Most are in English, with hundreds more in Hebrew, Spanish and French. Play one language or mix them any way you like.</p>
+  <p>The music comes from Apple Music. With a subscription you hear full songs. Without one you play the same game with 30-second previews. You need an internet connection to play.</p>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
+      <a href="mailto:NimoApps25@gmail.com?subject=Songoat">Contact</a>
+      <a href="https://nimomix.github.io/">More by Nimrod</a>
+    </nav>
+    <p>© 2026 Nimrod Bar. Apple, Apple Music, App Store, Game Center and iPhone are trademarks of Apple Inc. Songoat is not affiliated with Apple or with the artists shown.</p>
+  </div>
+</footer>
+<script src="game.js"></script>
+</body>
+</html>
